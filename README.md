@@ -18,7 +18,7 @@ The primary aim of this project was to create a controlled demonstration that ra
 
 ### Tools Used
 
-- Kali Linux, the secure OS environment the simulation was ran on.
+- [Kali Linux](https://www.kali.org/get-kali/#kali-platforms), the secure OS environment the simulation was ran on.
 - [Zphisher](https://github.com/htr-tech/zphisher.git), the software that the phishing campaign was ran from.
 
 ## Steps
